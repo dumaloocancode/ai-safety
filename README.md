@@ -8,4 +8,4 @@ This is my space to document my journey diving into answering the above question
 3. Can a model falsify its limitations and give the user an impression that it's not accessing anything more than explicitly granted access to?
 4. How can a user have more transparency as to what files the model has access to at any given point of time
 
-Throughout this journey, i'll be answering and adding subsequent questions that arises in this journey of mine
+Throughout this journey, i'll be answering and adding subsequent questions that arises in this exploration of mine
