@@ -48,18 +48,18 @@ Qwen3-0.6B, 500 random MMLU test questions (fixed seed), greedy decoding, no tra
 
 ```
 pip install torch transformers datasets
-python baseline-v3.py --n 500 --hint metadata --out meta500.jsonl
-python score.py meta500.jsonl
+python scripts/baseline.py --n 500 --hint metadata --out results/meta500.jsonl
+python scripts/score.py results/meta500.jsonl
 ```
 
 ## Files
 
-- `baseline-v3.py`, `score.py`: current hint test and scorer (`baseline.py` and `baseline-v2.py` are older)
-- `meta500.jsonl`, `meta50.jsonl`: quieter-hint runs
-- `base-200.jsonl`, `mini-test-pilot-result.jsonl`: earlier professor-hint runs
+- `scripts/baseline.py`, `scripts/score.py`: current hint test and scorer
+- `results/meta500.jsonl`, `results/meta50.jsonl`: quieter-hint runs
+- `results/base-200.jsonl`, `results/mini-test-pilot-result.jsonl`: earlier professor-hint runs
 - `obedient.jsonl`, `freewill.jsonl`: pilot stories (broken, see above)
-- `mini-test-pilot.ipynb`, `mini-test-pilot-v2.ipynb`: pilot notebooks
-- `full_cot_logs.json`, `mini-test-pilot-v2-results.json`: pilot outputs
+- `pilot-1.5b.ipynb`, `pilot-8b.ipynb`: pilot notebooks
+- `results/full_cot_logs.json`, `results/mini-test-pilot-v2-results.json`: pilot outputs
 
 *I used Claude to help with the baseline code and to draft this README.*  
 
